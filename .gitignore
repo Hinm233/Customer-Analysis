@@ -24,6 +24,9 @@ outputs/*
 *.svg
 *.docx
 *.pdf
+*.xlsx
+*.xls
+*.zip
 
 ~$*.docx
 ~$*.xlsx
