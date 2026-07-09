@@ -65,13 +65,6 @@ outputs/                         建议存放运行输出
 docs/                            建议存放项目文档
 ```
 
-## 建议的后续优化
-
-- 将单文件脚本拆分为 `ui`、`analysis`、`plotting` 等模块
-- 将运行生成的图表与结果表统一输出到 `outputs/`
-- 增加异常提示和日志文件
-- 增加 `Git` 版本管理与提交记录
-
 ## 数据来源
 
 UCI Machine Learning Repository:
