@@ -16,6 +16,15 @@ Thumbs.db
 outputs/*
 !outputs/.gitkeep
 
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.docx
+*.pdf
+
 ~$*.docx
 ~$*.xlsx
 ~$*.pptx
